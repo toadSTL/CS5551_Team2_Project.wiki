@@ -3,13 +3,17 @@
 ### Team Details ###
 
 Muhammad Ali
+
 Class ID: 61
 
 Gregory Brown
+
 Class ID: 5
 
 Pravalhika Kampally
+
 Class ID: 22
 
 David Oh
+
 Class ID: 36
