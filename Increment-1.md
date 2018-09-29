@@ -56,23 +56,36 @@ We created a testUMKCParkingApp using Ionic 3.  In the deployment section, you c
 
 Ultimately our goal is that users will be able to login via OAuth 2.0 or by calling for validation from our server, which will check their credentials against a list of signed up 'Users'.  These Users make up one of the three major parts of our DB scheme.  Below is an out line of the DB schema:
 
-####Users####
+#### Users ####
+
 id
+
 name
+
 umkcId
 
-####ParkingLots####
+#### ParkingLots ####
+
 id
+
 name
+
 maxNumber
+
 group
+
 type
 
-####Availibility####
+#### Availibility ####
+
 id
+ 
 parkingLotId
+
 userId
+
 timeReported
+
 availability
 
 In our current app all three of these are implemented under 'assets/data/' as .json objects.
@@ -186,12 +199,12 @@ More relevantly, below is a description of the accomplishments of this increment
 * developed Oaugth 2.0 login using firebase (Muhammad)
 
 Furthermore below is a list of issues with the existing code, which will serve as a basis for the backlog for increment 2:
-*Login function does no validation (need to incorporate OAuth 2.0 login and signup=>mongoDB for sign-in without OAuth 2.0)
-*Need to consider how to obfuscate password information in our database (suggest hash/salt)
-*Review and Finalize DB Schema and implement DB on server (AWS)
-*Actualize displayAvailability() function and create function to enable users to provide availability information
-*Coordinate Communication between app functions and server
-*Implement Home Page as Map of parking lots rather than list
+* Login function does no validation (need to incorporate OAuth 2.0 login and signup=>mongoDB for sign-in without OAuth 2.0)
+* Need to consider how to obfuscate password information in our database (suggest hash/salt)
+* Review and Finalize DB Schema and implement DB on server (AWS)
+* Actualize displayAvailability() function and create function to enable users to provide availability information
+* Coordinate Communication between app functions and server
+* Implement Home Page as Map of parking lots rather than list
 
 Generally our team communicated well and made effort towards implementing the project.
 
