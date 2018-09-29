@@ -54,7 +54,9 @@ And below are screenshots from testing in chrome.
 
 ### Project Management ###
 
+![Issues for Increment 1](https://raw.githubusercontent.com/toadSTL/CS5551_Team2_Project/master/Increment1/documentation/Issues.png)
 
+![Burndown for increment 1](https://raw.githubusercontent.com/toadSTL/CS5551_Team2_Project/master/Increment1/documentation/burndown.png)
 
 ### References ###
 
