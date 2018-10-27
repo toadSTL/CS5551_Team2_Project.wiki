@@ -32,6 +32,10 @@ Class ID: 22
 
 ### References ###
 
+
+
+[Simulated Sensor Device](https://developer.ibm.com/recipes/tutorials/create-a-simulated-device-with-simulated-sensors/)
+
 [Ionic 3 Documentation](https://ionicframework.com/docs/)
 
 [stackoverflow hide ionic tabs](https://stackoverflow.com/questions/44568816/hide-ionic-tabbar-on-specific-subpages-ionic-3)
