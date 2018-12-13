@@ -118,7 +118,8 @@ Then in the constructor for the home page we populate the a lot list
     lotList: LotList;
     aList: AvailabilityList;
 
-  constructor(public navCtrl: NavController, public http: HttpClient, private alertCtrl: AlertController) {
+  constructor(public navCtrl: NavController, public http: HttpClient, 
+                private alertCtrl: AlertController) {
     this.loadLots('assets/data/lots.json');
     this.loadAvailability('assets/data/availability.json');
   }
